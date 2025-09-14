@@ -1,0 +1,320 @@
+  /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Dancing Script', cursive, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #fff8e1, #ffecb3);
+            color: #5d4037;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        
+        /* Partículas/Corazones flotantes */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        
+        /* Sección hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: #f57f17;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .hero p {
+            font-size: 1.8rem;
+            max-width: 800px;
+            margin-bottom: 2rem;
+        }
+        
+        /* Botón */
+        .btn-flores {
+            background-color: #ffd54f;
+            color: #5d4037;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 2rem;
+            font-weight: bold;
+        }
+        
+        .btn-flores:hover {
+            background-color: #ffc107;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Secciones con contenido */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+/* El cuadro poema se queda igual */
+.poema {
+  position: relative;
+  background: linear-gradient(135deg, #fff8e1, #ffecb3);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2), 
+              0 6px 6px rgba(0,0,0,0.15), 
+              inset 0 2px 10px rgba(255,255,255,0.6);
+  transform: perspective(1000px) rotateX(2deg) rotateY(-2deg);
+  transition: all 0.4s ease;
+}
+
+.poema:hover {
+  transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1.03);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.25), 
+              0 10px 10px rgba(0,0,0,0.15), 
+              inset 0 3px 12px rgba(255,255,255,0.7);
+}
+
+.poema h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  color: #ff6f61;
+  margin-bottom: 20px;
+  text-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.poema p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  color: #444;
+  margin: 10px 0;
+  line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+}
+
+/* Corazones en la pantalla completa */
+.heart {
+  position: fixed;
+  font-size: 20px;
+  opacity: 0;
+  animation: floatUp 6s ease-in-out infinite;
+  z-index: 999; /* para que se vean encima */
+}
+
+/* Posiciones iniciales (esquinas de la pantalla) */
+.heart.tl { top: 0; left: 0; animation-delay: 0s; }
+.heart.tr { top: 0; right: 0; animation-delay: 2s; }
+.heart.bl { bottom: 0; left: 0; animation-delay: 4s; }
+.heart.br { bottom: 0; right: 0; animation-delay: 6s; }
+
+/* Animación volando más grande por la pantalla */
+@keyframes floatUp {
+  0%   { transform: translate(0,0) scale(0.6); opacity: 1; }
+  40%  { transform: translate(100px,-150px) scale(1.2); opacity: 0.8; }
+  70%  { transform: translate(-120px,-300px) scale(1); opacity: 0.6; }
+  100% { transform: translate(150px,-500px) scale(1.4); opacity: 0; }
+}
+
+
+
+        
+        /* Mensaje typed */
+        .typed-container {
+            min-height: 80px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+        
+        .typed-text {
+            font-size: 2rem;
+            color: #e65100;
+        }
+        
+        /* Corazones animados (adicionales) */
+        .heart {
+            position: absolute;
+            pointer-events: none;
+            animation: float 6s ease-in-out infinite;
+            opacity: 0.7;
+            color: #ff6d00;
+            font-size: 20px;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p, .poema p {
+                font-size: 1.2rem;
+            }
+            
+            .typed-text {
+                font-size: 1.5rem;
+            }
+        }
+        .btn-carta {
+  background: linear-gradient(135deg, #f9d423, #ff4e50);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+  box-shadow: 0 6px 15px rgba(255, 193, 7, 0.4);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+/* Efecto de brillo */
+.btn-carta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  transition: all 0.6s;
+}
+
+.btn-carta:hover::before {
+  left: 100%;
+}
+
+.btn-carta:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.6);
+}
+
+/* Estilo base del título */
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ae00ff;
+  text-shadow: 0 0 10px rgba(132, 0, 255, 0.7);
+}
+
+/* Animación de latido */
+@keyframes heartbeat {
+  0%   { transform: scale(1); }
+  25%  { transform: scale(1.1); }
+  50%  { transform: scale(1); }
+  75%  { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.heartbeat {
+  animation: heartbeat 1.2s infinite;
+}
+
+.romantic-text {
+  font-size: 1.4rem;
+  color: #fff;
+  text-align: center;
+  font-weight: 500;
+  text-shadow: 0 0 5px #ffd54f, 0 0 15px #ffeb3b, 0 0 30px #ffc107;
+  animation: glowFade 3s ease-in-out infinite, floatUp 6s ease-in-out infinite;
+  display: inline-block;
+  max-width: 80%;
+}
+
+/* Brillo suave que late */
+@keyframes glowFade {
+  0%, 100% {
+    text-shadow: 0 0 5px #a14fff, 0 0 15px #903bff, 0 0 30px #8f07ff;
+    transform: scale(1);
+  }
+  50% {
+    text-shadow: 0 0 20px #ff3b3b, 0 0 40px #ca1515, 0 0 60px #ff9800;
+    transform: scale(1.05);
+  }
+}
+
+/* Efecto flotante como si se elevara en el aire */
+@keyframes floatUp {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+  .music-control {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+  }
+
+  #music-btn {
+    font-size: 28px;
+    background: #ffccd5;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s;
+  }
+
+  #music-btn:hover {
+    background: #ff99aa;
+    transform: scale(1.1);
+  }
+
+  .playing {
+    animation: pulse 1s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.2);
+    }
+  }

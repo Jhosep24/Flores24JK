@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Amor - Día de las Flores Amarillas</title>
+    
+    <!-- Librerías externas -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+    <!-- Contenedor de partículas -->
+    <div id="particles-js"></div>
+    
+    <!-- Hero Section -->
+    <div class="hero">
+         <h1 id="titulo" data-aos="fade-down" data-aos-duration="1500">Para Mi Niña bonita Kiara</h1>
+<p class="romantic-text" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300">
+  🌻💛 En este día especial de las flores amarillas, quiero recordarte que eres <b>mi sol, mi alegría</b> 
+  y la razón más linda por la que sonrío cada día 💕✨  
+  <br><br>
+  ❤️ Te amo con todo mi corazón, mi preciosa Kiara ❤️
+</p>
+
+        <!-- Mensaje con typed.js -->
+        <div class="typed-container" data-aos="zoom-in" data-aos-delay="600">
+            <span class="typed-text"></span>
+        </div>
+        
+        <!-- Botón para flores -->
+        <button class="btn-flores" onclick="location.href='flores.html'" data-aos="zoom-in" data-aos-delay="900">Tus Flores Amarillas 💛</button>
+        <button class="btn-flores" onclick="location.href='index2.html'" data-aos="zoom-in" data-aos-delay="900">Tus Girasoles Amarillas 💛</button>
+        <button class="btn-carta" onclick="location.href='carta.html'" data-aos="zoom-in" data-aos-delay="900">Leer carta 💛</button>
+        
+    </div>
+    <div class="music-control">
+  <button id="music-btn">
+    🎵
+  </button>
+</div>
+
+<!-- Música de fondo -->
+<audio id="bg-music" loop>
+  <source src="assets/music/TU POETA.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio HTML5.
+</audio>
+    
+    <!-- Sección de poema -->
+<section data-aos="fade-right">
+  <div class="poema">
+    <h2>💛 Eres Mi Todo 💛</h2>
+    
+    <p>Las flores amarillas iluminan el camino,</p>
+    <p>pero ninguna brilla como tu dulce destino.</p>
+    <p>Eres la melodía que alegra mi existir,</p>
+    <p>mi sueño más hermoso, mi razón de vivir. 💕</p>
+    
+    <p>En tu mirada encuentro paz y ternura,</p>
+    <p>en tu sonrisa mi más bella fortuna. ✨</p>
+    <p>Mi Kiara, mi amor, mi eterno querer,</p>
+    <p>te amo hoy, mañana y por siempre, mi mi niña bonita. ❤️</p>
+
+    <!-- Corazones animados -->
+    <span class="heart tl">❤️</span>
+    <span class="heart tr">💖</span>
+    <span class="heart bl">💕</span>
+    <span class="heart br">💘</span>
+  </div>
+</section>
+
+
+    
+    <!-- Otra sección -->
+<section data-aos="fade-left">
+  <div class="poema">
+    <h2>Mi Promesa Eterna</h2>
+    <p>Te prometo amarte hoy, mañana y siempre,</p>
+    <p>ser tu apoyo en cada instante y tu sonrisa en los días grises. 🌈</p>
+    <p>Junto a ti quiero caminar toda mi vida,</p>
+    <p>porque mi corazón solo late por ti, y será tuyo por toda la eternidad. 💕✨</p>
+  </div>
+  
+</section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        // Inicializar AOS
+        AOS.init({
+            duration: 1200,
+            once: true
+        });
+        
+        // Configuración de particles.js
+        particlesJS('particles-js', {
+            particles: {
+                number: {
+                    value: 80,
+                    density: {
+                        enable: true,
+                        value_area: 800
+                    }
+                },
+                color: {
+                    value: ["#ffeb3b", "#ffd54f", "#ffc107", "#ffb300", "#ffa000"]
+                },
+                shape: {
+                    type: ["circle", "heart"],
+                    options: {
+                        heart: {
+                            particles: {
+                                size: {
+                                    value: 16
+                                }
+                            }
+                        }
+                    }
+                },
+                opacity: {
+                    value: 0.7,
+                    random: true
+                },
+                size: {
+                    value: 10,
+                    random: true
+                },
+                line_linked: {
+                    enable: false
+                },
+                move: {
+                    enable: true,
+                    speed: 2,
+                    direction: "none",
+                    random: true,
+                    straight: false,
+                    out_mode: "out",
+                    bounce: false
+                }
+            },
+            interactivity: {
+                detect_on: "canvas",
+                events: {
+                    onhover: {
+                        enable: true,
+                        mode: "bubble"
+                    },
+                    onclick: {
+                        enable: true,
+                        mode: "repulse"
+                    }
+                },
+                modes: {
+                    bubble: {
+                        distance: 100,
+                        size: 10,
+                        duration: 2,
+                        opacity: 0.8
+                    },
+                    repulse: {
+                        distance: 100,
+                        duration: 0.4
+                    }
+                }
+            }
+        });
+        
+        // Typed.js para mensajes románticos
+        document.addEventListener('DOMContentLoaded', function() {
+            var typed = new Typed('.typed-text', {
+                strings: [
+                    "Eres la luz de mis días...",
+                    "Cada momento a tu lado es un regalo...",
+                    "Tu sonrisa ilumina mi mundo...",
+                    "Te amo más de lo que las palabras pueden expresar...",
+                    "Eres mi sueño hecho realidad..."
+                ],
+                typeSpeed: 50,
+                backSpeed: 30,
+                backDelay: 2000,
+                loop: true,
+                showCursor: true,
+                cursorChar: '|'
+            });
+        });
+        
+        // Crear corazones adicionales que flotan
+        function createHearts() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '💖';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 5 + 5) + 's';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+        
+        // Generar corazones periódicamente
+        setInterval(createHearts, 300);
+
+
+         const titulo = document.getElementById("titulo");
+  const texto = titulo.textContent;
+  titulo.textContent = "";
+
+  // Efecto máquina de escribir
+  new Typed("#titulo", {
+    strings: [texto],
+    typeSpeed: 100,
+    showCursor: false,
+    onComplete: () => {
+      // Cuando termine de escribirse, aplicar animación de latido
+      titulo.classList.add("heartbeat");
+    }
+  });
+  
+
+const musicBtn = document.getElementById('music-btn');
+  const bgMusic = document.getElementById('bg-music');
+
+  let isPlaying = false;
+
+  musicBtn.addEventListener('click', () => {
+    if (!isPlaying) {
+      // Saltar a los 10 segundos antes de reproducir
+      bgMusic.currentTime = 12;
+      bgMusic.play();
+      musicBtn.classList.add('playing');
+      isPlaying = true;
+    } else {
+      bgMusic.pause();
+      musicBtn.classList.remove('playing');
+      isPlaying = false;
+    }
+  });
+    </script>
+</body>
+</html>
